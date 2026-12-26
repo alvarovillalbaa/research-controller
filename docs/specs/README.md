@@ -1,9 +1,11 @@
 # Bounded research controller specification
 
-Last updated: 2026-11-10
+Last updated: 2026-12-26
 
 Status: planned. The first release should provide a small usable local controller
 with supplied stage adapters, independent of Lab and any managed service.
+
+[Codex discovery goals and resumption](discovery-goals.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
 
 ## Public capability
 

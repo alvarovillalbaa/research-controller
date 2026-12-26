@@ -4,7 +4,7 @@
 > **Project family:** [AI Research Lab](https://github.com/alvarovillalbaa#ai-research-lab) · **Area:** Research orchestration
 <!-- project-family:end -->
 
-Last updated: 2026-11-10
+Last updated: 2026-12-26
 
 A planned reusable controller for bounded candidate-model research:
 generate or select tasks, collect student attempts and objective verification,
@@ -14,6 +14,8 @@ training, evaluate a frozen holdout, and propose promotion or rollback.
 **Status: planned.** This repository establishes the standalone product,
 interfaces, original requirements, and first implementation backlog. It contains
 no controller engine, package, CLI, provider integration, or model-quality result.
+
+[Codex discovery goals and resumption](docs/specs/discovery-goals.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
 
 ## Independent use
 
