@@ -1,6 +1,6 @@
 # Discovery attempt
 
-[Protocol](../../docs/specs/discovery-goals.md)
+[Protocol](../docs/specs/discovery-goals.md)
 
 Complete before submission, append observations afterwards and preserve superseded records. Leave unknown fields explicitly unknown. Use immutable references to approved storage. Exclude credentials, private samples and holdout answers.
 
