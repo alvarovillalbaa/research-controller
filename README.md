@@ -15,7 +15,7 @@ training, evaluate a frozen holdout, and propose promotion or rollback.
 interfaces, original requirements, and first implementation backlog. It contains
 no controller engine, package, CLI, provider integration, or model-quality result.
 
-[Codex discovery goals and resumption](docs/specs/discovery-goals.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
+[Codex discovery goals and resumption](docs/specs/discovery-goals.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/training-factory/README.md)
 
 ## Independent use
 

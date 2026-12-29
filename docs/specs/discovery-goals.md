@@ -1,6 +1,6 @@
 # Codex research goals and persistent experiment state
 
-[Controller specification](README.md) · [Lab program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md) · [Goal A protocol](https://github.com/alvarovillalbaa/model-architectures/blob/main/docs/specs/decision-model.md) · [Goal B protocol](https://github.com/alvarovillalbaa/model-posttraining/blob/main/docs/specs/method-discovery.md)
+[Controller specification](README.md) · [Lab program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/training-factory/README.md) · [Goal A protocol](https://github.com/alvarovillalbaa/model-architectures/blob/main/docs/specs/decision-model.md) · [Goal B protocol](https://github.com/alvarovillalbaa/model-posttraining/blob/main/docs/specs/method-discovery.md)
 
 **Operating plan.** Use two independent Codex threads, one goal per scientific claim. Requested execution profile for both is **Astra Ultra**. Select and verify the actual Codex profile in the client before starting, then record the displayed name, model identifier and effort when exposed. The [API model card](https://developers.openai.com/api/docs/models/gpt-6.3-astra) identifies `gpt-6.3-astra`, which does not establish a Codex preset called Ultra. Do not silently substitute another profile. A prompt cannot provision a model, resources or access.
 
