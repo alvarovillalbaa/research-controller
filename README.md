@@ -26,7 +26,7 @@ model tools. Lab will use the same public controller interface for demonstration
 
 [Component specification](docs/specs/README.md) defines the input/output seam,
 ownership, failure cases, and first useful acceptance case.
-[Original requirement provenance](docs/sources/provenance.json) records the
+[Original requirement provenance](docs/provenance/provenance.json) records the
 bounded self-improvement design from Lab.
 
 ## Ownership
@@ -43,3 +43,5 @@ weights. Publication and production rollout remain explicit external actions.
 
 MIT applies to this repository's authored material. No private evaluation-lab,
 decision-runtime, or research-contracts code is redistributed here.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
