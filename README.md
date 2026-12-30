@@ -17,6 +17,8 @@ no controller engine, package, CLI, provider integration, or model-quality resul
 
 [Codex discovery goals and resumption](docs/specs/discovery-goals.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
 
+[2027 plan for bounded runs, recovery and independent review](docs/roadmap/2027.md)
+
 ## Independent use
 
 The intended consumer supplies data-generation, training, evaluation, artifact,
