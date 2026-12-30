@@ -1,9 +1,10 @@
 # Bounded research controller specification
 
-Last updated: 2026-12-26
+Last updated: 2026-12-30
 
-Status: planned. The first release should provide a small usable local controller
-with supplied stage adapters, independent of Lab and any managed service.
+The [local v1 controller](local-v1.md) is a first usable candidate with
+supplied stage adapters, independent of Lab and managed services. The
+broader capability described here includes later orchestration and policy.
 
 [Codex discovery goals and resumption](discovery-goals.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/training-factory/README.md)
 
@@ -15,8 +16,15 @@ resource/attempt limits, and promotion criteria. Produce an inspectable run
 record linking candidate artifacts, attempts, measurements, failures, and the
 final promotion/rejection/rollback proposal.
 
-The first concrete API and record format must be versioned with the first
-implementation. This document specifies behavior, not an implemented wire schema.
+The local v1 API and journal have their own [versioned contract](local-v1.md).
+The [coordinated recovery contract](recovery-v1.md) adds explicit acceptance
+of external evidence and continuation from a completed stage prefix.
+The [post-training fixture API](pt-v1.md) uses those contracts to preserve
+detached runner observations and bind decisions to a frozen recipe.
+For long-running research, use the [discovery journal](discovery-journal-v1.md)
+to retain the operator's observations and cumulative resource usage.
+The [development search](search-v1.md) advances the journal through
+predeclared local trials with restart and contamination checks.
 
 ## Component boundaries
 
@@ -48,15 +56,18 @@ gates. A synthetic fixture never establishes real-model progress.
 
 ## First implementation and acceptance
 
-- [ ] Define the minimal local plan/run records and adapter call interface.
-- [ ] Execute one authored baseline/candidate workflow with supplied local adapters.
-- [ ] Preserve attempt identity, stage dependencies, input/output hashes, and failed outcomes.
-- [ ] Demonstrate accepted, rejected, cancelled, and unknown-result decisions.
-- [ ] Show evaluator/version drift and missing coverage prevent promotion.
-- [ ] Install and run the fixture independently of Lab, providers, databases, and GPUs.
-- [ ] Add a Lab recipe using exactly that public interface.
-
-All boxes remain pending until implementation and runtime evidence exist.
+- The local plan, request and replay record use declared stage dependencies,
+  attempt identities, and hash-bearing artifacts.
+- The owner suite covers promotion, rejection, cancellation, unknown outcome,
+  evaluator drift, missing coverage, and process interruption.
+- The [worked example](../../examples/fixture.py) runs directly from source.
+  The Lab workspace recipe at `experiments/local_research_controller/` exercises
+  the same API with a subprocess and exact-match verification. Repeat the
+  installation check for this revision before distributing a wheel.
+- Coordinated local reconciliation retains caller-verified evidence for the
+  exact outstanding stage and serializes publication and continuation.
+- A richer stage graph, multi-host recovery and explicit rollback need their
+  own contracts and tests.
 
 ## Existing projects
 
