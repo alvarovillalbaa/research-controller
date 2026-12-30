@@ -21,6 +21,8 @@ The [coordinated recovery contract](recovery-v1.md) adds explicit acceptance
 of external evidence and continuation from a completed stage prefix.
 The [post-training fixture API](pt-v1.md) uses those contracts to preserve
 detached runner observations and bind decisions to a frozen recipe.
+The [adapter comparison contract](peft-v1.md) pins matched training inputs,
+checks a bounded development sequence and verifies reload references offline.
 For long-running research, use the [discovery journal](discovery-journal-v1.md)
 to retain the operator's observations and cumulative resource usage.
 The [development search](search-v1.md) advances the journal through

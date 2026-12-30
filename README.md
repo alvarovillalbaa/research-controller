@@ -25,6 +25,10 @@ source admission and runs a CPU fixture through the same journal. It can stop
 at a stage boundary, resume from a verified receipt and compare a candidate
 against its development baseline. The fixtures use authored observations.
 
+The [adapter comparison contract](docs/specs/peft-v1.md) pairs LoRA and
+four-bit QLoRA plans, checks development stopping conditions and compares
+supplied reload and rollback references. All provider plans stay offline.
+
 The [offline discovery journal](docs/specs/discovery-journal-v1.md) tracks
 separate A and B records, reservations, observed outcomes and the next
 operator action. Its CLI never contacts a provider or dispatches a job.
